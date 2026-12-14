@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Directorio IA y Streaming</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="encabezado">
+    <h1>Mi Centro de Acceso</h1>
+    <p>Explora y elige tus plataformas de Inteligencia Artificial y Streaming</p>
+
+    <div class="contacto-rapido">
+      <a href="https://wa.me/573151316883?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20las%20plataformas" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+        Chatear por WhatsApp (3151316883)
+      </a>
+    </div>
+    
+    <div class="controles">
+      <input type="text" id="buscador" placeholder="Buscar plataforma (ej. Gemini, Netflix)...">
+      
+      <div class="filtros">
+        <button class="btn-filtro activo" data-categoria="todas">Todas</button>
+        <button class="btn-filtro" data-categoria="ia">Inteligencia Artificial</button>
+        <button class="btn-filtro" data-categoria="streaming">Streaming</button>
+        <button class="btn-filtro" data-categoria="favoritos">Favoritos ★</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="contenedor-grid" id="grid-plataformas"></main>
+
+  <script src="script.js"></script>
+</body>
+</html>
